@@ -1,0 +1,15 @@
+《海绵宝宝》角色图像
+
+原作者 Nickelodeon（NickRewind）。六枚角色图由 Wikimedia Commons 收录，来自 NickRewind 视频《Voice Acting Tips w/ Tom Kenny》中的角色组图。
+组图及六枚分图入口
+https://commons.wikimedia.org/wiki/File:SpongeBob_SquarePants_character_montage.png
+原视频
+https://www.youtube.com/watch?v=lCp4kX8T-gI
+图像许可来源页面所列为 Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+课堂使用时进行了抠边、裁切、缩放、独立练习底图排版及合影合成。海绵宝宝、派大星、章鱼哥、珊迪、蟹老板和小蜗取自同一动画。
+
+比奇堡合影背景由 ImageGen 生成。提示词为横向 3:2 的手绘海底街区。用蔚蓝海水、花形海云、远处海底小屋与两侧珊瑚围出空阔沙地，留出中下部供六个角色摆放。画面没有角色、文字或标志。
+
+原图与展示背景均使用 ImageGen 编辑或生成。原图提示词为「保留礼盒与拍摄角度，灰桌外围随意散放纸张、文具、钥匙、充电线等，普通室内照明，杂物不挡住盒边」。展示背景提示词为「斜俯拍的玫瑰粉石面，柔光、半透明玫瑰色玻璃与边缘轻薄丝织物，中央留空，无高台」。成品礼盒直接从新版随手拍裁剪并等比合成。

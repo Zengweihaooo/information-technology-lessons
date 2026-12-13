@@ -1,0 +1,9 @@
+* text=auto
+*.pptx -text
+*.docx -text
+*.pdf -text
+*.png -text
+*.jpg -text
+*.mp4 -text
+*.zip -text
+*.psd -text
